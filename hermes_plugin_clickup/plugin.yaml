@@ -1,0 +1,16 @@
+name: clickup
+version: 1.0.0
+description: ClickUp project management — list/create/update tasks, manage statuses, post comments, and discover workspace structure. Gives Hermes agentic control over ClickUp.
+author: Aion
+requires_env:
+  - CLICKUP_API_KEY
+provides_tools:
+  - clickup_list_spaces
+  - clickup_list_lists
+  - clickup_list_tasks
+  - clickup_get_task
+  - clickup_create_task
+  - clickup_update_task
+  - clickup_add_comment
+  - clickup_get_team_members
+provides_hooks: []

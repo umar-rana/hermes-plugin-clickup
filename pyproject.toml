@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermes-plugin-clickup"
+version = "1.0.0"
+description = "ClickUp project management plugin for Hermes Agent — list, create, update tasks, manage statuses, post comments, and discover workspace structure"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Umar Rana"}]
+requires-python = ">=3.10"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Project Management",
+]
+
+[project.entry-points."hermes_agent.plugins"]
+clickup = "hermes_plugin_clickup"
